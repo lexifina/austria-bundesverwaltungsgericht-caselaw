@@ -1,0 +1,26 @@
+{
+  "corpus": "at/bundesverwaltungsgericht/caselaw",
+  "path": "austria/bundesverwaltungsgericht/caselaw",
+  "name": "Case law: Austria, Bundesverwaltungsgericht (BVwG)",
+  "label": "Austria case law (Bundesverwaltungsgericht (BVwG))",
+  "language": "de",
+  "kind": "judgments",
+  "history": "in-force",
+  "coverage": "280000 decision texts (Entscheidungstexte) of the Bundesverwaltungsgericht from RIS, 2014-01-07 to 2026-01-29, one file and one commit each, dated the day decided. Decisions after 2026-01-29 are not yet in.",
+  "history_from": "2014-01-07",
+  "record_to": "2026-01-29",
+  "checked_on": "2026-12-02",
+  "record_note": "Court decisions, not laws: every commit is Kind: court. Only full decision texts are taken, not the Rechtssätze (headnote summaries). Each commit names the provisions it cites (Cites:).",
+  "in_force_trailer": "Decided",
+  "dates": {
+    "commit": "decided",
+    "time": "12:00 Europe/Vienna"
+  },
+  "source": {
+    "publisher": "Bundeskanzleramt, RIS - Rechtsinformationssystem des Bundes",
+    "dataset": "RIS OGD Judikatur (Bvwg)",
+    "url": "https://data.bka.gv.at/ris/api/v2.6/Judikatur"
+  },
+  "licence": "Creative Commons Namensnennung 4.0 International (CC BY 4.0)",
+  "credit": "Datenquelle: RIS - Rechtsinformationssystem des Bundes (www.ris.bka.gv.at), Bundeskanzleramt; Creative Commons Namensnennung 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/deed.de"
+}
